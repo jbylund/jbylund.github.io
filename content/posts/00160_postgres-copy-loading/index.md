@@ -1,7 +1,7 @@
 ---
 title: "PostgreSQL COPY Loading: Faster Bulk Import"
-date: 2026-08-29
-publishDate: 2026-08-29
+date: 2026-07-28
+publishDate: 2026-07-28
 tags: ["postgres", "performance", "python"]
 summary: "Switching from row-by-row inserts to PostgreSQL's COPY protocol meaningfully cut import time. Why COPY is fast, how to stream data into it from Python, and two approaches to expanding a JSON blob into a typed row."
 ---

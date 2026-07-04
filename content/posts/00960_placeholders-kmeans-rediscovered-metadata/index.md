@@ -1,7 +1,7 @@
 ---
 title: "We Clustered 8,000 Card Images and All K-Means Found Was Our Metadata"
-date: 2027-08-11
-publishDate: 2027-08-11
+date: 2027-01-26
+publishDate: 2027-01-26
 tags: ["frontend", "images", "cdn", "clustering", "css"]
 summary: "Card image placeholders from k-means centroids worked on the first try — 62 clusters, 11KB of CSS. Then we looked at what the clusters actually were, deleted the machine learning, and shipped a metadata lookup plus nine measured bytes per card instead."
 ---

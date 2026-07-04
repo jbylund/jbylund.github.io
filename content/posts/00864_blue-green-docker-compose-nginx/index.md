@@ -1,7 +1,7 @@
 ---
 title: "Zero-Downtime Deploys with Blue/Green Docker Compose and nginx"
-date: 2027-07-17
-publishDate: 2027-07-17
+date: 2027-01-05
+publishDate: 2027-01-05
 tags: ["infrastructure", "docker", "nginx", "deployment"]
 summary: "Two identical Docker Compose stacks behind one nginx upstream. Deploy by bringing up the new stack, waiting for a health check to pass, swapping the nginx upstream with a reload, then tearing down the old one — no orchestrator required."
 ---

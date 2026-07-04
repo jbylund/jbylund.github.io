@@ -1,7 +1,7 @@
 ---
 title: "We Indexed Card Prices and the Broadest Queries Got 4x Slower"
-date: 2027-08-25
-publishDate: 2027-08-25
+date: 2027-02-02
+publishDate: 2027-02-02
 tags: ["rust", "performance", "indexing", "benchmarking"]
 summary: "A new range index made selective price queries 7x faster and broad ones 4.5x slower. We measured the exact index-vs-scan crossover — about a third of the store — and taught the engine to refuse its own index past 25% selectivity, using two constants instead of a cost model."
 ---
@@ -102,6 +102,25 @@ Bailing out slightly early costs at most a few tenths of a millisecond of forgon
 The floor handles the other end: below a thousand ids, gathering is microseconds and always wins, and without it any match in a small store — unit tests, partial imports — would trip the fraction.
 
 With the guard, `usd<50` runs 0.58 ms and `(t:goblin or usd<50)` runs 1.00 ms, back at parity with the pre-index scan; selective queries are untouched ([PR #609](https://github.com/jbylund/sylvan_librarian/pull/609)).
+
+## The Expected Downside Measured as a Win
+
+There is an obvious objection: candidate sets don't just avoid scans, they feed *intersections*.
+In `usd<50 ft:fire`, the broad price index used to shield the expensive predicate — flavor text has no index, so pre-guard it only evaluated the 31k price candidates instead of all 97k printings.
+The guard removes that shield, and we expected to pay for it somewhere.
+Measured on both builds:
+
+| query | matches | unguarded | guarded |
+|---|---|---|---|
+| `ft:fire` (baseline) | 461 | 1.72 ms | 1.69 ms |
+| `usd<50 ft:fire` | 453 | 4.18 ms | 2.11 ms |
+| `usd<0.1 ft:fire` | 84 | 0.53 ms | 0.53 ms |
+| `usd<50 o:draw` | 4,128 | 2.28 ms | 0.38 ms |
+
+The shielded query was 2x *slower* than the unshielded one, for the same reason broad standalone ranges were: the ~1 ms gather-and-sort of 31k ids plus random-access evaluation at twice the per-element cost exceeded the value of skipping two-thirds of a sequential pass.
+With the guard, `usd<50 ft:fire` runs at parity with bare `ft:fire` — the And costs nothing beyond its most expensive child.
+And `usd<50 o:draw` is a 6x win nobody asked for: the broad price gather had been polluting an intersection that the oracle-text trigram index was already winning on its own.
+The guard doesn't just skip useless scans-avoidance; it stops feeding 31,000-element sets into intersections where the other side has 4,000.
 
 ## The Draft That Guarded Too Much
 

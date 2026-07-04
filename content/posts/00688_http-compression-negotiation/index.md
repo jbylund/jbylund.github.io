@@ -1,7 +1,7 @@
 ---
 title: "We Ignore Your Accept-Encoding q= Weights and Serve Better Compression Anyway"
-date: 2027-04-24
-publishDate: 2027-04-24
+date: 2026-11-24
+publishDate: 2026-11-24
 tags: ["python", "http", "compression", "falcon", "middleware"]
 summary: "Serving compressed HTTP responses correctly is more nuanced than calling gzip.compress(). This post walks through the CompressionMiddleware in Sylvan Librarian: Accept-Encoding negotiation, server-side algorithm priority, two distinct code paths for buffered versus streaming responses, the 200-byte skip threshold, Vary headers, and gzip mtime=0 for byte-identical repeated responses."
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Progressive Enhancement: Two Card Renderers for the Price of One"
-date: 2026-08-29
-publishDate: 2026-08-29
+date: 2026-08-04
+publishDate: 2026-08-04
 tags: ["javascript", "frontend", "progressive-enhancement"]
 summary: "/?q=fire always returns fully rendered HTML — no JavaScript required. JS layers typeahead and live updates on top. The cost: two card renderers that have to stay in sync."
 ---

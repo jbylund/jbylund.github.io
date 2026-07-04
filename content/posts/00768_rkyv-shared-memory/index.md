@@ -1,7 +1,7 @@
 ---
 title: "Shared Memory Collapsed Peak RSS from 1.3 GB to 350 MB Across Ten Workers"
-date: 2027-06-05
-publishDate: 2027-06-05
+date: 2026-12-15
+publishDate: 2026-12-15
 tags: ["rust", "performance", "memory", "rkyv"]
 summary: "Ten Bjoern worker processes each held ~150–200 MB of identical card data. The fix: serialize with rkyv into a flat archive, write it to /dev/shm, and mmap the file in every worker. One OS page-cache copy, shared by all."
 ---

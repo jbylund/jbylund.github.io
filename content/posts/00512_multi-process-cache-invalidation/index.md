@@ -1,7 +1,7 @@
 ---
 title: "Cache Invalidation Across 10 Processes: A Generation Counter"
-date: 2027-01-30
-publishDate: 2027-01-30
+date: 2026-10-13
+publishDate: 2026-10-13
 tags: ["python", "multiprocessing", "caching"]
 summary: "Ten worker processes share a port. A write that clears the cache on one worker leaves the other nine serving stale results. Fixed with a shared multiprocessing.Value generation counter checked on every request."
 ---

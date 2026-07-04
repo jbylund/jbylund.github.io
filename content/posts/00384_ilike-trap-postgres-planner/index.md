@@ -1,7 +1,7 @@
 ---
 title: "The ILIKE Trap: 40ms of Planning for 3ms of Work"
-date: 2026-12-05
-publishDate: 2026-12-05
+date: 2026-09-15
+publishDate: 2026-09-15
 tags: ["postgres", "sql", "performance"]
 summary: "ILIKE on a trigram-indexed column was spending ~40ms in the query planner for every ~3ms of execution. The fix was two lines of SQL and one line of Python — but finding it required understanding what the planner actually does with ILIKE."
 ---

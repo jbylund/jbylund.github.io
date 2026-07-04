@@ -1,7 +1,7 @@
 ---
 title: "Compiling a Query AST to Parameterized SQL"
-date: 2026-08-01
-publishDate: 2026-08-01
+date: 2026-07-14
+publishDate: 2026-07-14
 tags: ["sql", "postgres", "python"]
 summary: "Each AST node emits a SQL fragment and bound parameters. How the node hierarchy works, how different field types generate different SQL, and why user input never touches the query string. Covers text/regex/arithmetic; JSONB operators and the count+results CTE are in separate posts."
 ---

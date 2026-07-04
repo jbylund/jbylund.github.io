@@ -1,7 +1,7 @@
 ---
 title: "Autocomplete Without a Round-Trip: Suggestions from a Frozen In-Memory Type List"
-date: 2026-09-26
-publishDate: 2026-09-26
+date: 2026-08-18
+publishDate: 2026-08-18
 tags: ["javascript", "frontend", "ux", "rust"]
 summary: "When you type t:cre, the search box completes it to t:Creature before any network request leaves your browser. The type list lives in a frozen in-memory index, populated once at page load from the Rust engine."
 ---

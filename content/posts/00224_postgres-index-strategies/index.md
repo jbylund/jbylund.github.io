@@ -1,7 +1,7 @@
 ---
 title: "22 Indexes on One Table: How Card Search Uses Every Index Type PostgreSQL Has"
-date: 2026-09-26
-publishDate: 2026-09-26
+date: 2026-08-11
+publishDate: 2026-08-11
 tags: ["postgres", "sql", "indexing", "performance"]
 summary: "The magic.cards table carries indexes of every type PostgreSQL offers. A tour of trigram GIN for substring search, GIN for JSONB containment, B-tree for numerics, hash for exact-match fields, and an expression index that unlocks a color identity query that otherwise requires a full table scan."
 ---

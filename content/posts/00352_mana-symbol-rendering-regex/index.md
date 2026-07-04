@@ -1,7 +1,7 @@
 ---
 title: "Mana Symbol Rendering: Regex + Map for 47× Speedup"
-date: 2026-11-21
-publishDate: 2026-11-21
+date: 2026-09-08
+publishDate: 2026-09-08
 tags: ["javascript", "frontend", "performance"]
 summary: "Replacing a per-symbol replaceAll loop with a single regex pass and a Map lookup cut mana symbol conversion time by 47×. The mechanism, the benchmark, and a gotcha with stateful regex."
 ---

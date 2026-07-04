@@ -1,7 +1,7 @@
 ---
 title: "Keeping a CDN in Sync with Scryfall Using Set-Based Diffing"
-date: 2027-01-02
-publishDate: 2027-01-02
+date: 2026-09-29
+publishDate: 2026-09-29
 tags: ["frontend", "cdn", "images", "javascript"]
 summary: "Serving card images via CloudFront with responsive srcset, native lazy loading, and a sync script that uses Python set subtraction to find exactly which images are missing."
 ---

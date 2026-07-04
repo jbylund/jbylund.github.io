@@ -1,7 +1,7 @@
 ---
 title: "76× Faster Card Search by Moving Filtering Out of PostgreSQL"
-date: 2027-02-13
-publishDate: 2027-02-13
+date: 2026-10-20
+publishDate: 2026-10-20
 tags: ["rust", "python", "performance", "pyo3", "postgresql"]
 summary: "Card search moved from PostgreSQL into a Rust extension via PyO3. The 76× speedup came not from clever SQL tuning but from eliminating the database round-trip entirely — and from hitting a ceiling that Python itself could not clear."
 ---

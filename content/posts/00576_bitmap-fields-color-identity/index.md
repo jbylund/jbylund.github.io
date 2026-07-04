@@ -1,7 +1,7 @@
 ---
 title: "Color Identity in One Byte: Turning a Seq Scan into Bitwise AND"
-date: 2027-02-27
-publishDate: 2027-02-27
+date: 2026-10-27
+publishDate: 2026-10-27
 tags: ["rust", "postgresql", "performance", "bitmaps"]
 summary: "Why id:gruul was doing a full table scan and how encoding color identity as a 5-bit integer—twice, once in SQL and once in the Rust engine—fixed it with arithmetic that fits in a single CPU instruction."
 ---
