@@ -3,7 +3,7 @@ title: "13× the Throughput of FastAPI: Why I Use Falcon + Bjoern"
 date: 2026-06-27
 publishDate: 2026-06-27
 tags: ["python", "falcon", "bjoern", "fastapi", "performance"]
-summary: "Why Arcane Tutor uses Falcon and Bjoern instead of the FastAPI + uvicorn default: a preference for explicit, close-to-vanilla Python over framework magic."
+summary: "Why Sylvan Librarian uses Falcon and Bjoern instead of the FastAPI + uvicorn default: a preference for explicit, close-to-vanilla Python over framework magic."
 ---
 
 {{< sitename >}} caches search results, so most requests return without touching the database.
