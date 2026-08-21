@@ -1,7 +1,7 @@
 ---
 title: "We Indexed Card Prices and the Broadest Queries Got 4x Slower"
-date: 2027-02-02
-publishDate: 2027-02-02
+date: 2026-12-21
+publishDate: 2026-12-21
 tags: ["rust", "performance", "indexing", "benchmarking"]
 summary: "A new range index made selective price queries 7x faster and broad ones 4.5x slower. We measured the exact index-vs-scan crossover — about a third of the store — and taught the engine to refuse its own index past 25% selectivity, using two constants instead of a cost model."
 ---

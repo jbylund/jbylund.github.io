@@ -1,7 +1,7 @@
 ---
 title: "We Replaced 31,000 Filter Calls with 492 Words of AND"
-date: 2027-02-23
-publishDate: 2027-02-23
+date: 2027-01-05
+publishDate: 2027-01-05
 tags: ["rust", "performance", "query-engines", "bitmap-indexes", "benchmarking"]
 summary: "After streaming removed the ranking work, our color queries spent 0.25 ms delivering a one-cycle predicate: 31.5k filter-tree dispatches, each loading a 250-byte struct to read one byte. We transposed the low-cardinality dimensions into bitplanes — one 4 kB bitset per (dimension, value) — and the match phase became a word loop. Targeted queries: 1.89x geomean, 3.3x on the best rows, 103 kB total."
 ---

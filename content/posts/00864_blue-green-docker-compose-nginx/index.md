@@ -1,7 +1,7 @@
 ---
 title: "Zero-Downtime Deploys with Two Docker Compose Stacks and nginx"
-date: 2027-01-05
-publishDate: 2027-01-05
+date: 2026-12-01
+publishDate: 2026-12-01
 tags: ["infrastructure", "docker", "nginx", "deployment"]
 summary: "Two identical Docker Compose stacks on one host, both live behind nginx. Deploying restarts them one at a time and waits for a health check in between, so one stack is always serving — even when the new containers re-import the entire card database."
 ---

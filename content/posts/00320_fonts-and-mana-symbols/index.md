@@ -1,7 +1,7 @@
 ---
 title: "Why Mana Symbols Are a Custom Webfont, Not SVG Sprites"
-date: 2026-09-01
-publishDate: 2026-09-01
+date: 2026-08-28
+publishDate: 2026-08-28
 tags: ["frontend", "fonts", "css", "mtg"]
 summary: "Rendering Magic's mana symbols as a custom webfont: why a font beats SVG sprites or images, how subsetting drops a 200–300 KB file to under 40 KB, and the tradeoffs around font loading that the obvious approach misses."
 ---

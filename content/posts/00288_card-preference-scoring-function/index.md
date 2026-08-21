@@ -1,7 +1,7 @@
 ---
 title: "Scryfall Sorts Alphabetically. I Sort by CubeCobra Popularity."
-date: 2026-08-25
-publishDate: 2026-08-25
+date: 2026-08-24
+publishDate: 2026-08-24
 tags: ["postgres", "sql", "scoring"]
 summary: "Search results need two distinct scoring concerns: which printing of a card to surface, and which cards to rank first. Both are numeric ORDER BY expressions baked into the card rows."
 ---

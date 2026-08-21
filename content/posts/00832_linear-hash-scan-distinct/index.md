@@ -1,7 +1,7 @@
 ---
 title: "How Sort Order Makes HashMap Dedup Unnecessary"
-date: 2026-12-29
-publishDate: 2026-12-29
+date: 2026-11-26
+publishDate: 2026-11-26
 tags: ["rust", "performance", "query"]
 summary: "To deduplicate 97k printings down to one result per oracle ID, the engine uses a linear key-change scan instead of a HashMap — because the card store is sorted by oracle_id at build time, making equal keys always adjacent. No threshold needed; the invariant guarantees correctness."
 ---

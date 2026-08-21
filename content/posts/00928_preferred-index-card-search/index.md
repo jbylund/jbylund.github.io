@@ -1,7 +1,7 @@
 ---
 title: "The /random Index Pays Off Twice: 1.87x Faster on Common Card Searches"
-date: 2027-01-19
-publishDate: 2027-01-19
+date: 2026-12-11
+publishDate: 2026-12-11
 tags: ["rust", "performance", "query", "indexing"]
 summary: "The preferred-printing index built for /random already stored one entry per unique card. Reusing it for card-level search queries eliminates both the full-printings scan and the dedup step — a 1.87x geometric mean speedup on the most common access patterns."
 ---

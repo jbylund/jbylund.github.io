@@ -1,7 +1,7 @@
 ---
 title: "Four Algorithms for a Random Card Endpoint"
-date: 2027-01-12
-publishDate: 2027-01-12
+date: 2026-12-07
+publishDate: 2026-12-07
 tags: ["rust", "performance", "memory", "algorithms"]
 summary: "The /random endpoint used to keep a full copy of ~30k cards as Python dicts in every worker. Replacing it meant evaluating four algorithms in Rust, converging on a pre-built preferred-printing index stored in the shared mmap — O(n) time, near-zero per-worker memory, and within 4–6× of the original Python speed."
 ---

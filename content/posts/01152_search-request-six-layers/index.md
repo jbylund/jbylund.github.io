@@ -1,7 +1,7 @@
 ---
 title: "We Built a 76x Faster Query Engine and Kept the Slow One as a Safety Net"
-date: 2027-03-09
-publishDate: 2027-03-09
+date: 2027-01-15
+publishDate: 2027-01-15
 tags: ["architecture", "rust", "postgresql", "systems-design"]
 summary: "Sylvan Librarian answers most searches with an in-memory Rust engine that's 76x faster than the PostgreSQL path it replaced. It never deleted the PostgreSQL path. A single blanket except Exception is the entire contract between them, and that's not a bug — it's the design."
 ---

@@ -1,7 +1,7 @@
 ---
 title: "In-Process Card Search Without a Query Planner: Trigrams, Sorted Arrays, and Hash Maps"
-date: 2026-12-01
-publishDate: 2026-12-01
+date: 2026-11-02
+publishDate: 2026-11-02
 tags: ["rust", "performance", "indexing"]
 summary: "The index types used to accelerate filtering in the Rust engine: trigram sets, sorted arrays, hash maps, and how each maps to query operators."
 ---

@@ -1,7 +1,7 @@
 ---
 title: "We Priced a Trigram Index at 9 MB and Shipped 16 Bytes per Document Instead"
-date: 2027-02-09
-publishDate: 2027-02-09
+date: 2026-12-25
+publishDate: 2026-12-25
 tags: ["rust", "performance", "indexing", "text-search", "benchmarking"]
 summary: "Flavor text owned our search engine's slow tail. Instead of the 9 MB trigram index, we scan the 26k distinct strings at bind time behind a 128-bit learned fingerprint — features selected greedily against a needle workload, with the alphabet backfilled so no query ever goes unfiltered. The worst queries got 8–15x faster for 1 MB."
 ---
