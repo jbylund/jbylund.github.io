@@ -1,7 +1,7 @@
 ---
 title: "Paginating 30k Cards Without Sorting All of Them"
-date: 2026-12-22
-publishDate: 2026-12-22
+date: 2026-11-20
+publishDate: 2026-11-20
 tags: ["rust", "performance", "pagination"]
 summary: "Instead of sorting all matching cards and paginating, two quickselects identify the score boundary of the requested page; only those cards are fully sorted. O(n) scan, O(page) sort."
 ---

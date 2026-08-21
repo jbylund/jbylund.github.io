@@ -1,7 +1,7 @@
 ---
 title: "40× Faster Card Rendering: Why the Safe Approach Was Creating 1,400 Throwaway DOM Nodes"
-date: 2026-12-08
-publishDate: 2026-12-08
+date: 2026-11-11
+publishDate: 2026-11-11
 tags: ["javascript", "frontend", "performance"]
 summary: "createCardHTML called escapeHtml up to 14 times per card. The old DOM-node implementation looked safe and worked correctly — except for double quotes inside attributes. A single-pass regex fixed both the performance and the bug."
 ---

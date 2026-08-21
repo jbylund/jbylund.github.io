@@ -1,7 +1,7 @@
 ---
 title: "Rust-Backed Caching Cut TTL Overhead by 6× with One Import Swap"
-date: 2026-11-03
-publishDate: 2026-11-03
+date: 2026-10-12
+publishDate: 2026-10-12
 tags: ["python", "rust", "performance", "caching"]
 summary: "Swapping cachetools for cachebox (a Rust-backed Python cache) required only a thin key-hashing compatibility wrapper. TTLCache operations went from 537 ns/op to 90 ns/op — a 6× gain for a one-line dependency change."
 ---

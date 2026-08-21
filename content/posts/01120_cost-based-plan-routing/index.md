@@ -1,7 +1,7 @@
 ---
 title: "We Replaced Our Query Planner's Decision Tree with a Cost Model, and It Tied"
-date: 2027-03-02
-publishDate: 2027-03-02
+date: 2027-01-11
+publishDate: 2027-01-11
 tags: ["rust", "query-engine", "performance", "planner"]
 summary: "We deleted the decision tree that picked execution plans and replaced it with argmin over a per-plan cost model fed exact counts. On a 520-query survey it came out 0.996x — a hair slower. We shipped it anyway, because one cost rule is more extensible than four hand-disjoint preconditions, and a cost model can express an offset-by-selectivity crossover no fixed threshold can."
 ---

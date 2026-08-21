@@ -1,7 +1,7 @@
 ---
 title: "Stop Using `ORDER BY RANDOM()`: It Scans the Whole Table"
-date: 2026-10-06
-publishDate: 2026-10-06
+date: 2026-09-22
+publishDate: 2026-09-22
 tags: ["postgres", "python", "performance", "caching"]
 summary: "The /random_search endpoint ran two full-table queries on every request. A 10-minute TTL cache materialized the 30k preferred-printing list once; individual requests then did an in-memory sample. Zero DB round-trips on the hot path."
 ---

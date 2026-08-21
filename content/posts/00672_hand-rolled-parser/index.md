@@ -1,7 +1,7 @@
 ---
 title: "Hand-Rolling a Recursive Descent Parser for 49× Speedup"
-date: 2026-11-17
-publishDate: 2026-11-17
+date: 2026-10-22
+publishDate: 2026-10-22
 tags: ["parser", "python", "performance"]
 summary: "pyparsing's backtracking was the latency ceiling (~3.2k parses/sec). How we identified it, built a hand-written recursive-descent parser with pyparsing as a live parity check, and caught 22 edge cases along the way."
 ---

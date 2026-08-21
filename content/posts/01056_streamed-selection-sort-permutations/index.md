@@ -1,7 +1,7 @@
 ---
 title: "We Were Quickselecting 31,000 Matches to Return 100"
-date: 2027-02-16
-publishDate: 2027-02-16
+date: 2026-12-31
+publishDate: 2026-12-31
 tags: ["rust", "performance", "query-engines", "pagination", "benchmarking"]
 summary: "Half the cost of our broad queries was ranking results nobody would see: sort keys, prefer scoring, and a quickselect over every match, to keep 100. We split match from order — count matches sequentially, then walk a precomputed permutation and touch only page cards. The broad-query tail got 1.66x faster, deep pagination became free, and exact totals never wavered."
 ---
